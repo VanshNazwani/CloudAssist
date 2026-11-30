@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudAssist - AI IT Support</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <header class="header">
+            <div class="brand">
+                <div class="logo">C</div>
+                <div>
+                    <h1>CloudAssist</h1>
+                    <p>AI-powered IT support</p>
+                </div>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                Assistant Online
+            </div>
+        </header>
+
+        <main class="chat-container">
+
+            <div class="welcome">
+                <div class="welcome-icon">✦</div>
+                <h2>How can I help you today?</h2>
+                <p>Ask me about IT, cloud infrastructure or networking.</p>
+            </div>
+
+            <div class="suggestions">
+                <button onclick="sendSuggestion(this)">
+                    How do I secure an EC2 instance?
+                </button>
+
+                <button onclick="sendSuggestion(this)">
+                    Why is my VPN not connecting?
+                </button>
+
+                <button onclick="sendSuggestion(this)">
+                    Explain AWS IAM
+                </button>
+
+                <button onclick="sendSuggestion(this)">
+                    How do I troubleshoot a 403 error?
+                </button>
+            </div>
+
+            <div id="chatMessages" class="messages"></div>
+
+        </main>
+
+        <footer class="input-area">
+            <div class="input-box">
+                <textarea
+                    id="userInput"
+                    placeholder="Ask a technical question..."
+                    rows="1"
+                ></textarea>
+
+                <button id="sendButton" onclick="sendMessage()">
+                    ↑
+                </button>
+            </div>
+
+            <p class="disclaimer">
+                AI-generated responses may contain inaccuracies.
+            </p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
